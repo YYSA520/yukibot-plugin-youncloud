@@ -1,6 +1,6 @@
 /** YukiBot YounCloud 扩展：登录 / 账户信息 / 签到 / 兑换（Markdown 卡片） */
 
-const MENTION = (ctx) => `<@${ctx.userId}>`
+const MENTION = (ctx) => `<qqbot-at-user id="${ctx.userId}" />`
 
 function origin(ctx) {
   return String(ctx.env?.YOUNCLOUD_ORIGIN || 'https://im-a.gay').replace(/\/+$/, '')
