@@ -1,0 +1,13 @@
+{
+  "name": "youncloud",
+  "displayName": "YounCloud 扩展",
+  "version": "0.2.0",
+  "description": "YounCloud 账户集成：令牌登录、账户信息、每日签到、兑换码兑换。",
+  "endpoint": "https://yukibot-plugins.im-a.gay/youncloud",
+  "commands": [
+    { "name": "login", "description": "登录 YounCloud", "usage": "/login <令牌> 或 /login exit" },
+    { "name": "yc", "description": "查看已登录的 YounCloud 账户信息", "usage": "/yc" },
+    { "name": "checkin", "description": "进行 YounCloud 每日签到", "usage": "/checkin" },
+    { "name": "code", "description": "兑换 YounCloud 兑换码", "usage": "/code <兑换码>" }
+  ]
+}
